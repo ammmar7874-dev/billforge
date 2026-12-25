@@ -121,5 +121,3 @@ by billed revenue, and receivables aging buckets.
 ## License
 
 MIT © 2026 Muhammad Ammar Amjad. See [LICENSE](LICENSE).
-
-Pattern inspiration: polarsource/polar billing patterns (Apache-2.0). Original code; no source copied.
